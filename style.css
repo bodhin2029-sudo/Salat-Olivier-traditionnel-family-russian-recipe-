@@ -1,0 +1,114 @@
+body {
+  background-color: Linen;
+  font-family: Georgia, serif;
+  text-align: center;
+  color: SaddleBrown;
+}
+
+.header {
+  background-color: Bisque;
+  padding: 25px;
+  margin: 20px;
+  border-radius: 25px;
+}
+
+h1 {
+  color: Sienna;
+  font-size: 38px;
+}
+
+h2 {
+  color: Peru;
+  font-size: 25px;
+}
+
+h3 {
+  color: Sienna;
+  font-size: 26px;
+}
+
+p {
+  font-size: 18px;
+  width: 650px;
+  margin: 18px auto;
+}
+
+.mainimage {
+  width: 340px;
+  height: 340px;
+  border-radius: 25px;
+}
+
+.intro {
+  background-color: papayawhip;
+  padding: 18px;
+  margin: 20px;
+  border-radius: 20px;
+}
+
+.flexbox {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin: 25px;
+}
+
+.ingredients {
+  background-color: Wheat;
+  width: 390px;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.steps {
+  background-color: Wheat;
+  width: 390px;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+ul {
+  text-align: left;
+  display: inline-block;
+  font-size: 18px;
+}
+
+ol {
+  text-align: left;
+  display: inline-block;
+  font-size: 18px;
+}
+
+.smallimage {
+  width: 280px;
+  height: 210px;
+  border-radius: 18px;
+}
+
+.creator {
+  background-color: Tan;
+  padding: 20px;
+  margin: 25px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.image2 {
+  width: 360px;
+  height: 220px;
+  border-radius: 18px;
+  display: block;
+  margin: 15px auto;
+}
+
+a {
+  color: Sienna;
+  font-size: 18px;
+}
+.stepsimage {
+  width: 300px;
+  height: 225px;
+  border-radius: 18px;
+  display: block;
+  margin: 20px auto;
+}
